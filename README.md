@@ -1,8 +1,8 @@
 # 2027 运维技术支持实习岗位清单（每日更新）
 
-最近 30 天企业官网新发布的运维技术支持方向的实习岗位，共 52 个，每天自动更新。
+最近 30 天企业官网新发布的运维技术支持方向的实习岗位，共 51 个，每天自动更新。
 
-最近更新：2026-12-19（北京时间）
+最近更新：2026-12-20（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_devops_internship)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -52,7 +52,7 @@
 
 - [IT技术支持](#it技术支持)（12）
 - [运维工程师](#运维工程师)（11）
-- [运维开发工程师](#运维开发工程师)（9）
+- [运维开发工程师](#运维开发工程师)（8）
 - [网络安全](#网络安全)（6）
 - [系统安全](#系统安全)（5）
 - [技术文档工程师](#技术文档工程师)（3）
@@ -105,7 +105,6 @@
 | Momenta | 嵌入式软件实习生 | 上海 | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1192115.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E8%BF%90%E7%BB%B4%E5%BC%80%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | MiniMax | AI Infra 智能运维研发实习生 | 北京、上海 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1178637.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E8%BF%90%E7%BB%B4%E5%BC%80%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | MiniMax | AI Infra 智能运维研发实习生 | 北京、上海 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1178592.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E8%BF%90%E7%BB%B4%E5%BC%80%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 途牛 | 运维实习生(J12975) | 南京 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161763.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E8%BF%90%E7%BB%B4%E5%BC%80%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 
 ## 网络安全
 
