@@ -1,7 +1,226 @@
 {
-  "updated": "2026-12-22",
-  "from": "2026-11-23",
+  "updated": "2026-12-23",
+  "from": "2026-11-24",
   "jobs": [
+    {
+      "id": 1221228,
+      "title": "安全研究实习生（漏洞数据生成方向）",
+      "company": "智源研究院",
+      "brand": "智源研究院",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1HHm0h39MNIk31Xit01uXf3r.png",
+      "company_tags": [],
+      "url": "https://app.mokahr.com/campus-recruitment/baai/42174#/job/ff2a8d67-d23f-4fcb-bc2f-b2f24a60952d",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "运维/技术支持",
+      "category_l3": "网络安全",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "计算机类",
+        "网络安全与执法"
+      ],
+      "graduation_requirement": "计算机、网络安全等相关专业,硕士研究生及以上在读。",
+      "major_requirement": "计算机、网络安全等相关专业,硕士研究生及以上在读。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "越界访问、UAF、整数溢出等常见漏洞及其成因",
+        "基本的编译调试能力"
+      ],
+      "posted_at": "2026-12-22T08:17:32",
+      "first_seen_at": "2026-12-22T21:13:47.130445",
+      "last_seen_at": "2026-12-22T21:15:25.741556"
+    },
+    {
+      "id": 1219819,
+      "title": "AI业务安全实习生 - 安全与风控",
+      "company": "字节跳动",
+      "brand": "字节跳动",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://jobs.bytedance.com/campus/position/7722024316729018677/detail",
+      "status": "open",
+      "cities": [
+        "北京",
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        },
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "运维/技术支持",
+      "category_l3": "网络安全",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "计算机类",
+        "信息安全"
+      ],
+      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。",
+      "major_requirement": "本科及以上学历在读，信息安全、计算机相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "常见Web、系统安全漏洞原理、利用方式以及解决方案",
+        "Web应用架构、协议（HTTP/HTTPS）、加密技术和原理",
+        "编程语言（Go/Python/Java）"
+      ],
+      "posted_at": "2026-12-21T23:21:56.817000",
+      "first_seen_at": "2026-12-22T19:12:42.090862",
+      "last_seen_at": "2026-12-22T19:58:33.521218"
+    },
+    {
+      "id": 1219820,
+      "title": "大模型安全研究实习生（系统与漏洞分析方向） - 安全与风控",
+      "company": "字节跳动",
+      "brand": "字节跳动",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://jobs.bytedance.com/campus/position/7722015971297478917/detail",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "运维/技术支持",
+      "category_l3": "系统安全",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "C/C++或Python中的至少一门语言",
+        "基本的代码阅读和调试能力",
+        "进程、内存管理等操作系统基础知识"
+      ],
+      "posted_at": "2026-12-21T22:48:46.920000",
+      "first_seen_at": "2026-12-22T19:12:42.090862",
+      "last_seen_at": "2026-12-22T19:16:38.333567"
+    },
+    {
+      "id": 1220237,
+      "title": "Collect technical documents, organize data, and assist AC with work",
+      "company": "Infineon",
+      "brand": "Infineon",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2b2QQi38waad1KJ5X1k7kes.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://jobs.infineon.com/careers/job/563808972531510",
+      "status": "open",
+      "cities": [
+        "重庆"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "重庆",
+          "city": "重庆"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "运维/技术支持",
+      "category_l3": "技术文档工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "工学"
+      ],
+      "graduation_requirement": "Bachelor degree achieved or Master's degree in progress.",
+      "major_requirement": "Electrical Engineering or Automation or Electronic Information Engineering is preferred, or related.",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "unknown",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Software development / test knowledge",
+        "C language",
+        "Embedded system knowledge",
+        "English level Grade 4 or above"
+      ],
+      "posted_at": "2026-12-21T21:40:59",
+      "first_seen_at": "2026-12-22T19:37:39.919758",
+      "last_seen_at": "2026-12-22T19:39:40.176695"
+    },
     {
       "id": 1218331,
       "title": "IT Cluster Trainee 资讯科技联盟实习生",
@@ -61,7 +280,7 @@
       ],
       "posted_at": "2026-12-21T09:55:38",
       "first_seen_at": "2026-12-21T20:09:55.502667",
-      "last_seen_at": "2026-12-21T20:17:40.302047"
+      "last_seen_at": "2026-12-22T20:05:42.523831"
     },
     {
       "id": 1219248,
@@ -120,7 +339,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T21:10:24.338895",
-      "last_seen_at": "2026-12-21T21:42:38.230170"
+      "last_seen_at": "2026-12-22T20:59:12.830850"
     },
     {
       "id": 1219241,
@@ -173,14 +392,14 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T21:10:24.338895",
-      "last_seen_at": "2026-12-21T21:42:34.498529"
+      "last_seen_at": "2026-12-22T20:59:12.830850"
     },
     {
       "id": 1216552,
       "title": "ADAS软件工程效能提升实习生_XC",
       "company": "博世集团（Bosch Group）",
       "brand": "博世",
-      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/702f2bcd46aa08e819a9ef6dd7e6ba503ede01a0c27e702acb9314f1858e832a.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/48cocE30inch2ndwNd2ycOw5.png",
       "company_tags": [
         "foreign"
       ],
@@ -233,7 +452,7 @@
       ],
       "posted_at": "2026-12-18T12:50:20",
       "first_seen_at": "2026-12-18T21:22:01.017928",
-      "last_seen_at": "2026-12-21T21:26:51.665763"
+      "last_seen_at": "2026-12-22T21:18:48.690735"
     },
     {
       "id": 1215815,
@@ -304,7 +523,7 @@
       ],
       "posted_at": "2026-12-17T23:13:23",
       "first_seen_at": "2026-12-18T20:00:05.683209",
-      "last_seen_at": "2026-12-21T19:43:49.919931"
+      "last_seen_at": "2026-12-22T19:42:49.592362"
     },
     {
       "id": 1215026,
@@ -372,14 +591,14 @@
       ],
       "posted_at": "2026-12-17T18:29:25.267000",
       "first_seen_at": "2026-12-18T19:01:39.314601",
-      "last_seen_at": "2026-12-21T19:01:46.768129"
+      "last_seen_at": "2026-12-22T19:01:53.544275"
     },
     {
       "id": 1214227,
       "title": "Post Trade App Support",
       "company": "Societe Generale",
       "brand": "Societe Generale",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1TDYpzH4jrpUpmqz33y06S.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4fTj0z17EvYQ1Kdha32lGxSJ.png",
       "company_tags": [
         "foreign",
         "listed"
@@ -421,7 +640,7 @@
       ],
       "posted_at": "2026-12-17T05:00:00",
       "first_seen_at": "2026-12-17T19:54:47.092167",
-      "last_seen_at": "2026-12-21T20:59:17.224218"
+      "last_seen_at": "2026-12-22T20:36:52.354572"
     },
     {
       "id": 1214865,
@@ -489,14 +708,14 @@
       ],
       "posted_at": "2026-12-17T01:41:37",
       "first_seen_at": "2026-12-17T21:26:57.415535",
-      "last_seen_at": "2026-12-21T21:46:54.966358"
+      "last_seen_at": "2026-12-22T21:40:46.288294"
     },
     {
       "id": 1212979,
       "title": "AI 芯片方向 · 技术文档与项目支持实习生",
       "company": "清微智能",
       "brand": "清微智能",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2TV4N84w3pWF2sBYas3z7SkF.svg",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1sQdgs2GwyI31Tzxos46fDqr.png",
       "company_tags": [
         "unicorn"
       ],
@@ -556,7 +775,7 @@
       ],
       "posted_at": "2026-12-16T05:48:54",
       "first_seen_at": "2026-12-16T22:24:20.708149",
-      "last_seen_at": "2026-12-21T22:26:30.727393"
+      "last_seen_at": "2026-12-22T22:25:17.406071"
     },
     {
       "id": 1212775,
@@ -616,7 +835,7 @@
       ],
       "posted_at": "2026-12-15T23:00:19",
       "first_seen_at": "2026-12-16T21:12:20.601403",
-      "last_seen_at": "2026-12-21T20:52:35.676240"
+      "last_seen_at": "2026-12-22T20:56:36.011758"
     },
     {
       "id": 1208920,
@@ -673,14 +892,14 @@
       ],
       "posted_at": "2026-12-15T09:23:12",
       "first_seen_at": "2026-12-15T19:19:23.175256",
-      "last_seen_at": "2026-12-21T19:17:13.550063"
+      "last_seen_at": "2026-12-22T19:44:30.681910"
     },
     {
       "id": 1209574,
       "title": "【Intern】IT网络与AI自动化实习生",
       "company": "均胜电子",
       "brand": "均胜电子",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2Tr2YV4sISCrTxGcs48eF8D.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -729,64 +948,7 @@
       ],
       "posted_at": "2026-12-15T06:08:30",
       "first_seen_at": "2026-12-15T19:47:44.500615",
-      "last_seen_at": "2026-12-21T19:53:02.612564"
-    },
-    {
-      "id": 1208923,
-      "title": "IT运维工程师(鸠江实习）(J18593)",
-      "company": "亚康股份",
-      "brand": "亚康股份",
-      "company_logo_url": null,
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://asiacom.zhiye.com/social/detail?jobAdId=97a2e4a6-0b0a-4952-be2e-273fc4318dad",
-      "status": "open",
-      "cities": [
-        "芜湖"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "安徽",
-          "city": "芜湖"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "运维/技术支持",
-      "category_l3": "运维工程师",
-      "education_min": "college",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "计算机类"
-      ],
-      "graduation_requirement": "在读学生",
-      "major_requirement": "大专及以上、计算机相关专业。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "在读学生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 3000,
-      "salary_max": 4000,
-      "skills": [
-        "业界主流厂家服务器、存储的原理、操作",
-        "独立解决服务器、系统故障的能力",
-        "Windows、Linux系统",
-        "OFFICE等办公软件",
-        "口头与书面沟通、表达能力"
-      ],
-      "posted_at": "2026-12-15T06:01:41",
-      "first_seen_at": "2026-12-15T19:19:23.175256",
-      "last_seen_at": "2026-12-21T19:17:13.550063"
+      "last_seen_at": "2026-12-22T19:51:06.418509"
     },
     {
       "id": 1208851,
@@ -842,14 +1004,14 @@
       ],
       "posted_at": "2026-12-14T23:42:38.480000",
       "first_seen_at": "2026-12-15T19:15:50.810424",
-      "last_seen_at": "2026-12-21T19:15:29.728323"
+      "last_seen_at": "2026-12-22T19:13:32.434017"
     },
     {
       "id": 1204385,
       "title": "网络安全工程师实习生",
       "company": "伊顿中国",
       "brand": "伊顿中国",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/7UENs1WwlRbNdLcF2STgsc.png",
       "company_tags": [
         "foreign"
       ],
@@ -905,14 +1067,14 @@
       ],
       "posted_at": "2026-12-11T02:31:04",
       "first_seen_at": "2026-12-11T19:39:29.006723",
-      "last_seen_at": "2026-12-21T19:45:52.218032"
+      "last_seen_at": "2026-12-22T19:43:06.219499"
     },
     {
       "id": 1205086,
       "title": "运维工程师 （办公软件方向）",
       "company": "超聚变",
       "brand": "超聚变",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1TzIk93Rcr2J31fDiE2hn5Hr.webp",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2ALuK74spr6S14KU8A3AJHm9.png",
       "company_tags": [
         "unicorn",
         "foreign",
@@ -953,7 +1115,7 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T20:52:13.989904",
-      "last_seen_at": "2026-12-21T19:50:57.854493"
+      "last_seen_at": "2026-12-22T20:34:52.418775"
     },
     {
       "id": 1202085,
@@ -1011,14 +1173,14 @@
       ],
       "posted_at": "2026-12-09T20:34:33.967000",
       "first_seen_at": "2026-12-10T19:44:11.234315",
-      "last_seen_at": "2026-12-21T19:31:31.677810"
+      "last_seen_at": "2026-12-22T19:29:33.990628"
     },
     {
       "id": 1198739,
       "title": "安全运营实习生",
       "company": "安克创新",
       "brand": "安克创新",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3XZmRc2hJtNi1LpxVZ33W4fX.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4BeHoy4oWUj62mZdzYcIfX2.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -1074,14 +1236,14 @@
       ],
       "posted_at": "2026-12-09T01:12:37.362000",
       "first_seen_at": "2026-12-09T19:01:27.591559",
-      "last_seen_at": "2026-12-21T19:01:54.352276"
+      "last_seen_at": "2026-12-22T19:02:00.158311"
     },
     {
       "id": 1197936,
       "title": "​​安全开发实习生 Safety Development Intern​",
       "company": "特斯拉",
       "brand": "特斯拉",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4E1tmE19H3TL1MZOV5dW9Qj.png",
       "company_tags": [
         "foreign"
       ],
@@ -1133,7 +1295,7 @@
       ],
       "posted_at": "2026-12-08T10:10:20",
       "first_seen_at": "2026-12-08T20:24:59.312132",
-      "last_seen_at": "2026-12-21T20:45:38.068142"
+      "last_seen_at": "2026-12-22T20:39:38.772178"
     },
     {
       "id": 1197025,
@@ -1199,7 +1361,7 @@
       ],
       "posted_at": "2026-12-08T01:44:57.427000",
       "first_seen_at": "2026-12-08T19:29:47.384428",
-      "last_seen_at": "2026-12-21T19:21:42.577435"
+      "last_seen_at": "2026-12-22T19:19:41.142451"
     },
     {
       "id": 1198610,
@@ -1262,14 +1424,14 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T21:13:17.614133",
-      "last_seen_at": "2026-12-21T20:44:42.558386"
+      "last_seen_at": "2026-12-22T19:23:05.868046"
     },
     {
       "id": 1197944,
       "title": "AI Infra监控/自动化/调优开发工程师（J107815）",
       "company": "百度",
       "brand": "百度",
-      "company_logo_url": "https://www.baidu.com/favicon.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/kmj3A3Y0D8x2JXwAWICwNE.png",
       "company_tags": [
         "internet",
         "listed"
@@ -1332,14 +1494,14 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T20:24:59.747513",
-      "last_seen_at": "2026-12-21T20:14:58.562681"
+      "last_seen_at": "2026-12-22T20:21:01.748749"
     },
     {
       "id": 1197942,
       "title": "安全架构实习生（J107859）",
       "company": "百度",
       "brand": "百度",
-      "company_logo_url": "https://www.baidu.com/favicon.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/kmj3A3Y0D8x2JXwAWICwNE.png",
       "company_tags": [
         "internet",
         "listed"
@@ -1388,14 +1550,14 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T20:24:59.747513",
-      "last_seen_at": "2026-12-21T20:14:58.562681"
+      "last_seen_at": "2026-12-22T20:21:01.748749"
     },
     {
       "id": 1194736,
       "title": "AI产品体验运营专员",
       "company": "小米集团",
       "brand": "小米",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4nCdZL3mLaXx3Q6GZX2cQiEL.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wbcHR3w5Opv2bfGSk2oJkZq.png",
       "company_tags": [
         "internet",
         "listed"
@@ -1455,7 +1617,7 @@
       ],
       "posted_at": "2026-12-06T21:35:52.321000",
       "first_seen_at": "2026-12-07T19:29:24.385280",
-      "last_seen_at": "2026-12-21T19:21:31.653742"
+      "last_seen_at": "2026-12-22T19:19:09.584974"
     },
     {
       "id": 1193933,
@@ -1512,7 +1674,7 @@
       ],
       "posted_at": "2026-12-04T21:35:18",
       "first_seen_at": "2026-12-05T20:08:02.179894",
-      "last_seen_at": "2026-12-21T20:38:22.756991"
+      "last_seen_at": "2026-12-22T20:52:22.228540"
     },
     {
       "id": 1192125,
@@ -1577,7 +1739,7 @@
       ],
       "posted_at": "2026-12-03T23:48:13.213000",
       "first_seen_at": "2026-12-04T19:29:50.808060",
-      "last_seen_at": "2026-12-21T19:22:08.981968"
+      "last_seen_at": "2026-12-22T19:20:07.545003"
     },
     {
       "id": 1192117,
@@ -1644,7 +1806,7 @@
       ],
       "posted_at": "2026-12-03T23:48:13.213000",
       "first_seen_at": "2026-12-04T19:29:35.174588",
-      "last_seen_at": "2026-12-21T19:21:35.789729"
+      "last_seen_at": "2026-12-22T19:19:32.875833"
     },
     {
       "id": 1192115,
@@ -1711,63 +1873,7 @@
       ],
       "posted_at": "2026-12-03T23:48:13.213000",
       "first_seen_at": "2026-12-04T19:29:33.782615",
-      "last_seen_at": "2026-12-21T19:21:33.739299"
-    },
-    {
-      "id": 1192492,
-      "title": "应用软件运维技术类实习生_移动事业部",
-      "company": "亚信科技",
-      "brand": "亚信科技",
-      "company_logo_url": null,
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://xin.asiainfo.com:19583/webapps/ai-hr-tam-office-web/isLogin/job-details/71476",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "运维/技术支持",
-      "category_l3": "运维工程师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "unlimited",
-      "experience_requirement": "工作经验：不限",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Linux 系统基础操作",
-        "常用命令",
-        "MySQL、PostgreSQL等数据库基本操作",
-        "简单 SQL 语句",
-        "Shell/Python 等脚本语言基础",
-        "TCP/IP 协议、网络基础"
-      ],
-      "posted_at": "2026-12-03T21:38:29",
-      "first_seen_at": "2026-12-04T20:07:51.401476",
-      "last_seen_at": "2026-12-21T20:03:04.133306"
+      "last_seen_at": "2026-12-22T19:19:30.695335"
     },
     {
       "id": 1211301,
@@ -1824,14 +1930,14 @@
       ],
       "posted_at": "2026-12-03T01:31:19.160000",
       "first_seen_at": "2026-12-16T19:13:46.237439",
-      "last_seen_at": "2026-12-21T19:10:16.289244"
+      "last_seen_at": "2026-12-22T19:12:42.090862"
     },
     {
       "id": 1187640,
       "title": "基础软件运维技术类实习生_移动事业部",
       "company": "亚信科技",
       "brand": "亚信科技",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49S4grkfLqz32Fu4Z3FdKdo.png",
       "company_tags": [
         "listed"
       ],
@@ -1884,7 +1990,7 @@
       ],
       "posted_at": "2026-12-02T19:38:32",
       "first_seen_at": "2026-12-03T17:43:51.251350",
-      "last_seen_at": "2026-12-21T20:03:04.133306"
+      "last_seen_at": "2026-12-22T19:59:01.191581"
     },
     {
       "id": 1183907,
@@ -1940,14 +2046,14 @@
       ],
       "posted_at": "2026-12-02T02:00:09.667000",
       "first_seen_at": "2026-12-03T16:02:24.858061",
-      "last_seen_at": "2026-12-21T19:01:46.768129"
+      "last_seen_at": "2026-12-22T19:01:53.544275"
     },
     {
       "id": 1187433,
       "title": "【Intern】IT运维实习生",
       "company": "均胜电子",
       "brand": "均胜电子",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2Tr2YV4sISCrTxGcs48eF8D.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -1995,7 +2101,7 @@
       ],
       "posted_at": "2026-12-02T01:57:48",
       "first_seen_at": "2026-12-03T17:35:27.370293",
-      "last_seen_at": "2026-12-21T19:53:02.612564"
+      "last_seen_at": "2026-12-22T19:51:06.418509"
     },
     {
       "id": 1185142,
@@ -2038,66 +2144,7 @@
       ],
       "posted_at": "2026-12-02T00:37:22",
       "first_seen_at": "2026-12-03T16:18:32.028997",
-      "last_seen_at": "2026-12-21T19:07:45.333118"
-    },
-    {
-      "id": 1184157,
-      "title": "AI运维实习生",
-      "company": "世和基因",
-      "brand": "世和基因",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2jn50tqeWlz1s58Q91nsTt8.ico",
-      "company_tags": [
-        "unicorn"
-      ],
-      "url": "https://www.hotjob.cn/wt/geneseeq/web/index?brandCode=1&recruitType=1#postId=194701",
-      "status": "open",
-      "cities": [
-        "南京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "南京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "运维/技术支持",
-      "category_l3": "IT技术支持",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "计算机类",
-        "网络工程"
-      ],
-      "graduation_requirement": "28届、29届本科及以上在读，计算机、网络工程、信息技术等相关专业优先。",
-      "major_requirement": "计算机、网络工程、信息技术等",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [
-        2028,
-        2029
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "常用办公软件",
-        "根据操作步骤和报错信息初步排查问题",
-        "IP、DNS 等网络基础"
-      ],
-      "posted_at": "2026-12-01T02:19:03",
-      "first_seen_at": "2026-12-03T16:05:35.604971",
-      "last_seen_at": "2026-12-21T19:27:40.186490"
+      "last_seen_at": "2026-12-22T19:16:49.197937"
     },
     {
       "id": 1185147,
@@ -2154,7 +2201,7 @@
       ],
       "posted_at": "2026-11-30T23:26:04",
       "first_seen_at": "2026-12-03T16:19:03.350775",
-      "last_seen_at": "2026-12-21T19:08:18.976829"
+      "last_seen_at": "2026-12-22T19:17:22.366428"
     },
     {
       "id": 1180461,
@@ -2208,14 +2255,14 @@
       ],
       "posted_at": "2026-11-30T18:17:17",
       "first_seen_at": "2026-11-30T19:00:18.132022",
-      "last_seen_at": "2026-12-21T20:09:55.502667"
+      "last_seen_at": "2026-12-22T20:05:42.523831"
     },
     {
       "id": 1183264,
       "title": "安全工程师-客户端方向（实习）",
       "company": "杭州炎魂网络科技有限公司",
       "brand": "杭州炎魂网络科技",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33mYEv4p6nD44vJEzT1MlIIQ.png",
       "company_tags": [],
       "url": "https://app.mokahr.com/campus-recruitment/yanhun/24017#/job/d71eec9d-28d4-40bf-9b02-a4eec1c8ac40",
       "status": "open",
@@ -2262,14 +2309,14 @@
       ],
       "posted_at": "2026-11-30T15:18:39",
       "first_seen_at": "2026-11-30T21:46:11.264418",
-      "last_seen_at": "2026-12-21T21:24:43.299620"
+      "last_seen_at": "2026-12-22T21:18:28.728495"
     },
     {
       "id": 1183254,
       "title": "Linux系统运维实习生-27届",
       "company": "寒武纪",
       "brand": "寒武纪",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1gln7JYEp6W3paKDk3aexdt.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/24cmsy2p17FHGETRc1bNmZL.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -2322,14 +2369,14 @@
       ],
       "posted_at": "2026-11-30T14:56:12",
       "first_seen_at": "2026-11-30T21:45:26.400532",
-      "last_seen_at": "2026-12-21T19:01:15.396401"
+      "last_seen_at": "2026-12-22T19:01:17.030272"
     },
     {
       "id": 1185454,
       "title": "财务系统顾问实习生",
       "company": "国投云网数字科技有限公司",
       "brand": "国投云网数字科技",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1vCcqw3zVKQO1lw6ADHWE3F.png",
       "company_tags": [
         "listed"
       ],
@@ -2379,14 +2426,14 @@
       ],
       "posted_at": "2026-11-30T10:46:58",
       "first_seen_at": "2026-12-03T16:25:51.234182",
-      "last_seen_at": "2026-12-21T19:17:06.694809"
+      "last_seen_at": "2026-12-22T19:17:06.396606"
     },
     {
       "id": 1180836,
       "title": "Agent安全研究实习生",
       "company": "网易",
       "brand": "网易",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/MDkQE2BqUzZ1hTvsK1QRk8p.png",
       "company_tags": [
         "internet",
         "listed"
@@ -2440,14 +2487,14 @@
       ],
       "posted_at": "2026-11-30T06:18:49",
       "first_seen_at": "2026-11-30T19:03:45.621886",
-      "last_seen_at": "2026-12-21T21:02:23.740994"
+      "last_seen_at": "2026-12-22T21:04:24.408932"
     },
     {
       "id": 1181666,
       "title": "IT Operations Intern",
       "company": "Philips",
       "brand": "Philips",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2NgskhVtlke3DE5nl8QkcD.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1xkxUH2iFrtq2hf2nQ4dYl3P.png",
       "company_tags": [
         "foreign"
       ],
@@ -2496,14 +2543,14 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T19:42:03.525507",
-      "last_seen_at": "2026-12-21T19:49:01.865795"
+      "last_seen_at": "2026-12-22T20:01:02.858407"
     },
     {
       "id": 1177482,
       "title": "应用软件运维技术类实习生_大湾区业务中心",
       "company": "亚信科技",
       "brand": "亚信科技",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49S4grkfLqz32Fu4Z3FdKdo.png",
       "company_tags": [
         "listed"
       ],
@@ -2551,14 +2598,14 @@
       ],
       "posted_at": "2026-11-27T14:02:43",
       "first_seen_at": "2026-11-27T19:42:33.618469",
-      "last_seen_at": "2026-12-21T20:03:04.133306"
+      "last_seen_at": "2026-12-22T19:59:01.191581"
     },
     {
       "id": 1177483,
       "title": "基础软件运维技术类实习生_移动事业部",
       "company": "亚信科技",
       "brand": "亚信科技",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49S4grkfLqz32Fu4Z3FdKdo.png",
       "company_tags": [
         "listed"
       ],
@@ -2600,7 +2647,7 @@
       "skills": [],
       "posted_at": "2026-11-27T10:56:19",
       "first_seen_at": "2026-11-27T19:42:33.618469",
-      "last_seen_at": "2026-12-21T20:03:04.133306"
+      "last_seen_at": "2026-12-22T19:59:01.191581"
     },
     {
       "id": 1178637,
@@ -2676,7 +2723,7 @@
       ],
       "posted_at": "2026-11-27T03:44:44.848000",
       "first_seen_at": "2026-11-27T21:23:03.089328",
-      "last_seen_at": "2026-12-21T19:21:42.577435"
+      "last_seen_at": "2026-12-22T19:19:41.142451"
     },
     {
       "id": 1178592,
@@ -2742,7 +2789,7 @@
       ],
       "posted_at": "2026-11-27T03:44:44.848000",
       "first_seen_at": "2026-11-27T21:09:20.271851",
-      "last_seen_at": "2026-12-21T19:19:06.483948"
+      "last_seen_at": "2026-12-22T19:17:07.083466"
     },
     {
       "id": 1173540,
@@ -2795,7 +2842,7 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1173538,
@@ -2848,14 +2895,14 @@
       "skills": [],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1172698,
       "title": "信息安全实习生（D111563 ）",
       "company": "作业帮",
       "brand": "作业帮",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1yU7tz3QAN5m4fu9HR1lkUfd.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3gj1FU4umxD84kiLPn4aFU2i.png",
       "company_tags": [
         "unicorn"
       ],
@@ -2914,14 +2961,14 @@
       ],
       "posted_at": "2026-11-25T16:46:49",
       "first_seen_at": "2026-11-25T21:22:23.245593",
-      "last_seen_at": "2026-12-21T20:50:23.562990"
+      "last_seen_at": "2026-12-22T20:44:22.549964"
     },
     {
       "id": 1172757,
       "title": "26/27 Off-cycle intern-ADV-KDI-Cloud-Beijing",
       "company": "毕马威",
       "brand": "毕马威",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/PnyDc3PEGnZ428fBr4ouv7v.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2496on2okun31rBzha3AsfJq.png",
       "company_tags": [
         "foreign"
       ],
@@ -2973,14 +3020,14 @@
       ],
       "posted_at": "2026-11-25T16:16:41",
       "first_seen_at": "2026-11-25T21:26:25.001435",
-      "last_seen_at": "2026-12-21T19:51:39.975990"
+      "last_seen_at": "2026-12-22T19:49:44.685152"
     },
     {
       "id": 1171423,
       "title": "基础软件运维技术类实习生_移动事业部",
       "company": "亚信科技",
       "brand": "亚信科技",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49S4grkfLqz32Fu4Z3FdKdo.png",
       "company_tags": [
         "listed"
       ],
@@ -3028,14 +3075,14 @@
       ],
       "posted_at": "2026-11-25T07:13:41",
       "first_seen_at": "2026-11-25T19:42:21.490661",
-      "last_seen_at": "2026-12-21T20:03:04.133306"
+      "last_seen_at": "2026-12-22T19:59:01.191581"
     },
     {
       "id": 1168379,
       "title": "IT Intern - AI Enablement",
       "company": "Lubrizol Corporation",
       "brand": "Lubrizol Corporation",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1GWdW13FpgM12mgI6rbcGpz.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1CdH8O3DmJRM3YnUdpXObVi.png",
       "company_tags": [],
       "url": "https://jobs.lubrizol.com/job/Pudong-New-District-IT-Intern-AI-Enablement-SH-201204/1453300100",
       "status": "open",
@@ -3074,130 +3121,7 @@
       ],
       "posted_at": "2026-11-24T00:00:00",
       "first_seen_at": "2026-11-24T20:05:19.899631",
-      "last_seen_at": "2026-12-21T19:39:28.758427"
-    },
-    {
-      "id": 1168264,
-      "title": "TRAINEE: IT Service Management Specialist",
-      "company": "Societe Generale",
-      "brand": "Societe Generale",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1TDYpzH4jrpUpmqz33y06S.png",
-      "company_tags": [
-        "foreign",
-        "listed"
-      ],
-      "url": "https://careers.societegenerale.com/en/job-offers/trainee-it-service-management-specialist-26000BUZ-en",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "运维/技术支持",
-      "category_l3": "IT技术支持",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "工学"
-      ],
-      "graduation_requirement": "In order to apply for the Trainee position please ensure you have completed your qualification and will be available to work full time for the duration of the Trainee contract.",
-      "major_requirement": "Hold a relevant Bachelors or Masters degree in Information Technology, Engineering or similar",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Microsoft Office (Excel, Powerpoint, Word)",
-        "VBA",
-        "Power BI",
-        "SQL",
-        "Linux OS",
-        "Database",
-        "Network",
-        "ITIL or IT Production Processes",
-        "Major incident management",
-        "coordination skill",
-        "project management skill",
-        "trading related Front, Middle & Back Office activities",
-        "Fluent English"
-      ],
-      "posted_at": "2026-11-23T13:00:00",
-      "first_seen_at": "2026-11-24T19:55:41.661005",
-      "last_seen_at": "2026-12-21T20:59:17.224218"
-    },
-    {
-      "id": 1163963,
-      "title": "IT应用安全实习生",
-      "company": "小红书",
-      "brand": "小红书",
-      "company_logo_url": null,
-      "company_tags": [
-        "unicorn"
-      ],
-      "url": "https://job.xiaohongshu.com/campus/position/23176",
-      "status": "open",
-      "cities": [
-        "上海",
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        },
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "运维/技术支持",
-      "category_l3": "网络安全",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "OWASP Top 10",
-        "常见应用漏洞的原理、利用方式及修复方法",
-        "渗透测试步骤、方法和流程",
-        "渗透测试",
-        "漏洞分析能力",
-        "Burp Suite、sqlmap 等常用工具",
-        "手动测试",
-        "Java、Python、Go 中至少一种语言",
-        "代码审计能力"
-      ],
-      "posted_at": "2026-11-23T00:00:00",
-      "first_seen_at": "2026-11-23T19:07:42.762995",
-      "last_seen_at": "2026-12-21T20:44:42.558386"
+      "last_seen_at": "2026-12-22T19:53:14.316154"
     }
   ]
 }
