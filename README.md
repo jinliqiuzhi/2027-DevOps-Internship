@@ -2,7 +2,7 @@
 
 最近 30 天企业官网新发布的运维技术支持方向的实习岗位，兼顾 2026 届春招补录与 2027 届实习，共 **53** 个，每天自动更新。
 
-最近更新：**2026-12-23**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-24**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -31,14 +31,14 @@
 ## 目录
 
 - [IT技术支持](#it技术支持)（11）
-- [运维工程师](#运维工程师)（9）
-- [运维开发工程师](#运维开发工程师)（8）
+- [运维工程师](#运维工程师)（10）
+- [运维开发工程师](#运维开发工程师)（9）
 - [网络安全](#网络安全)（7）
 - [系统安全](#系统安全)（6）
-- [技术文档工程师](#技术文档工程师)（4）
+- [技术文档工程师](#技术文档工程师)（3）
 - [系统管理员](#系统管理员)（2）
 - [网络工程师](#网络工程师)（1）
-- [其他](#其他)（5）
+- [其他](#其他)（4）
 
 ## IT技术支持
 
@@ -60,6 +60,7 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **平安科技** | **[数据中心助理工程师](https://jinliqiuzhi.com/jobs/1223139.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 深圳 | 2026-12-23 | — |
 | **航天世景** | **[技术实习生](https://jinliqiuzhi.com/jobs/1214865.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-17 | — |
 | **亚康股份** | **[IT运维工程师（弋江实习）(J18599)](https://jinliqiuzhi.com/jobs/1208920.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 芜湖 | 2026-12-15 | — |
 | **超聚变** | **[运维工程师 （办公软件方向）](https://jinliqiuzhi.com/jobs/1205086.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88)** | — | 2026-12-11 | — |
@@ -74,6 +75,7 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **莉莉丝** | **[【28届校招储备】研发效能实习生](https://jinliqiuzhi.com/jobs/1221847.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E8%BF%90%E7%BB%B4%E5%BC%80%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 上海 | 2026-12-23 | — |
 | **汇丰控股** | **[Data Engineering Intern](https://jinliqiuzhi.com/jobs/1215815.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E8%BF%90%E7%BB%B4%E5%BC%80%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 西安 | 2026-12-18 | — |
 | **MiniMax** | **[流量接入研发实习生](https://jinliqiuzhi.com/jobs/1197025.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E8%BF%90%E7%BB%B4%E5%BC%80%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京、上海 | 2026-12-08 | — |
 | **百度** | **[AI Infra监控/自动化/调优开发工程师（J107815）](https://jinliqiuzhi.com/jobs/1197944.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E8%BF%90%E7%BB%B4%E5%BC%80%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-08 | — |
@@ -113,7 +115,6 @@
 | **Infineon** | **[Collect technical documents, organize data, and assist AC with work](https://jinliqiuzhi.com/jobs/1220237.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E6%8A%80%E6%9C%AF%E6%96%87%E6%A1%A3%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 重庆 | 2026-12-22 | — |
 | **清微智能** | **[AI 芯片方向 · 技术文档与项目支持实习生](https://jinliqiuzhi.com/jobs/1212979.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E6%8A%80%E6%9C%AF%E6%96%87%E6%A1%A3%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-16 | — |
 | **交通运输信息安全中心** | **[（信息化、网络安全、计算机）科研实习生](https://jinliqiuzhi.com/jobs/1173540.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E6%8A%80%E6%9C%AF%E6%96%87%E6%A1%A3%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-11-26 | — |
-| **Lubrizol Corporation** | **[IT Intern - AI Enablement](https://jinliqiuzhi.com/jobs/1168379.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E6%8A%80%E6%9C%AF%E6%96%87%E6%A1%A3%E5%B7%A5%E7%A8%8B%E5%B8%88)** | — | 2026-11-24 | — |
 
 ## 系统管理员
 
@@ -134,7 +135,6 @@
 |---|---|---|---|---|
 | **Tencent** | **[【Tencent Cloud 2028 Bright Star Program】 Site Reliability Engineer Intern, International Services 108531](https://jinliqiuzhi.com/jobs/1219248.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=other)** | 日喀则 | 2026-12-21 | — |
 | ↳ | **[【Tencent Cloud 2028 Bright Star Program】 Site Reliability Engineer Intern, International Services 108532](https://jinliqiuzhi.com/jobs/1219241.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=other)** | — | 2026-12-21 | — |
-| **博世** | **[ADAS软件工程效能提升实习生_XC](https://jinliqiuzhi.com/jobs/1216552.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=other)** | 苏州 | 2026-12-18 | — |
 | **特斯拉** | **[​​安全开发实习生 Safety Development Intern​](https://jinliqiuzhi.com/jobs/1197936.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=other)** | 上海 | 2026-12-08 | — |
 | **亚信科技** | **[基础软件运维技术类实习生_移动事业部](https://jinliqiuzhi.com/jobs/1177483.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=other)** | 兰州 | 2026-11-27 | — |
 
