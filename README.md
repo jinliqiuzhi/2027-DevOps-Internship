@@ -1,8 +1,8 @@
 # 2027 运维技术支持实习岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的运维技术支持方向的实习岗位，兼顾 2026 届春招补录与 2027 届实习，共 **53** 个，每天自动更新。
+最近 30 天企业官网新发布的运维技术支持方向的实习岗位，兼顾 2026 届春招补录与 2027 届实习，共 **49** 个，每天自动更新。
 
-最近更新：**2026-12-24**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-25**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>53</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/intern/devops.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_devops_internship">锦鲤求职 · 运维技术支持实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>49</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/intern/devops.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_devops_internship">锦鲤求职 · 运维技术支持实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/directions/intern/devops.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_devops_internship">
@@ -31,11 +31,11 @@
 ## 目录
 
 - [IT技术支持](#it技术支持)（11）
-- [运维工程师](#运维工程师)（10）
 - [运维开发工程师](#运维开发工程师)（9）
-- [网络安全](#网络安全)（7）
+- [运维工程师](#运维工程师)（8）
+- [网络安全](#网络安全)（6）
 - [系统安全](#系统安全)（6）
-- [技术文档工程师](#技术文档工程师)（3）
+- [技术文档工程师](#技术文档工程师)（2）
 - [系统管理员](#系统管理员)（2）
 - [网络工程师](#网络工程师)（1）
 - [其他](#其他)（4）
@@ -56,21 +56,6 @@
 | **国投云网数字科技** | **[财务系统顾问实习生](https://jinliqiuzhi.com/jobs/1185454.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=IT%E6%8A%80%E6%9C%AF%E6%94%AF%E6%8C%81)** | 北京 | 2026-11-30 | — |
 | **Philips** | **[IT Operations Intern](https://jinliqiuzhi.com/jobs/1181666.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=IT%E6%8A%80%E6%9C%AF%E6%94%AF%E6%8C%81)** | 上海 | 2026-11-30 | — |
 
-## 运维工程师
-
-| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
-|---|---|---|---|---|
-| **平安科技** | **[数据中心助理工程师](https://jinliqiuzhi.com/jobs/1223139.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 深圳 | 2026-12-23 | — |
-| **航天世景** | **[技术实习生](https://jinliqiuzhi.com/jobs/1214865.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-17 | — |
-| **亚康股份** | **[IT运维工程师（弋江实习）(J18599)](https://jinliqiuzhi.com/jobs/1208920.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 芜湖 | 2026-12-15 | — |
-| **超聚变** | **[运维工程师 （办公软件方向）](https://jinliqiuzhi.com/jobs/1205086.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88)** | — | 2026-12-11 | — |
-| **神州数码** | **[运维实习生(J24086)](https://jinliqiuzhi.com/jobs/1193933.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 芜湖 | 2026-12-05 | — |
-| **亚信科技** | **[基础软件运维技术类实习生_移动事业部](https://jinliqiuzhi.com/jobs/1187640.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 武汉 | 2026-12-03 | — |
-| **寒武纪** | **[Linux系统运维实习生-27届](https://jinliqiuzhi.com/jobs/1183254.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-11-30 | — |
-| **亚信科技** | **[应用软件运维技术类实习生_大湾区业务中心](https://jinliqiuzhi.com/jobs/1177482.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 广州 | 2026-11-27 | — |
-| **毕马威** | **[26/27 Off-cycle intern-ADV-KDI-Cloud-Beijing](https://jinliqiuzhi.com/jobs/1172757.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-11-26 | — |
-| **亚信科技** | **[基础软件运维技术类实习生_移动事业部](https://jinliqiuzhi.com/jobs/1171423.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-11-25 | — |
-
 ## 运维开发工程师
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
@@ -85,17 +70,29 @@
 | **MiniMax** | **[AI Infra 智能运维研发实习生](https://jinliqiuzhi.com/jobs/1178637.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E8%BF%90%E7%BB%B4%E5%BC%80%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京、上海 | 2026-11-27 | — |
 | ↳ | **[AI Infra 智能运维研发实习生](https://jinliqiuzhi.com/jobs/1178592.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E8%BF%90%E7%BB%B4%E5%BC%80%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京、上海 | 2026-11-27 | — |
 
+## 运维工程师
+
+| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
+|---|---|---|---|---|
+| **平安科技** | **[数据中心助理工程师](https://jinliqiuzhi.com/jobs/1223139.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 深圳 | 2026-12-23 | — |
+| **航天世景** | **[技术实习生](https://jinliqiuzhi.com/jobs/1214865.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-17 | — |
+| **亚康股份** | **[IT运维工程师（弋江实习）(J18599)](https://jinliqiuzhi.com/jobs/1208920.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 芜湖 | 2026-12-15 | — |
+| **超聚变** | **[运维工程师 （办公软件方向）](https://jinliqiuzhi.com/jobs/1205086.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88)** | — | 2026-12-11 | — |
+| **神州数码** | **[运维实习生(J24086)](https://jinliqiuzhi.com/jobs/1193933.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 芜湖 | 2026-12-05 | — |
+| **亚信科技** | **[基础软件运维技术类实习生_移动事业部](https://jinliqiuzhi.com/jobs/1187640.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 武汉 | 2026-12-03 | — |
+| **寒武纪** | **[Linux系统运维实习生-27届](https://jinliqiuzhi.com/jobs/1183254.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-11-30 | — |
+| **亚信科技** | **[应用软件运维技术类实习生_大湾区业务中心](https://jinliqiuzhi.com/jobs/1177482.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 广州 | 2026-11-27 | — |
+
 ## 网络安全
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **滴滴** | **[日常实习-安全研发实习生-代驾事业部【MJ021098】](https://jinliqiuzhi.com/jobs/1224543.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8)** | 杭州 | 2026-12-24 | — |
 | **智源研究院** | **[安全研究实习生（漏洞数据生成方向）](https://jinliqiuzhi.com/jobs/1221228.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8)** | — | 2026-12-22 | — |
 | **字节跳动** | **[AI业务安全实习生 - 安全与风控](https://jinliqiuzhi.com/jobs/1219819.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8)** | 北京、杭州 | 2026-12-22 | — |
 | **伊顿中国** | **[网络安全工程师实习生](https://jinliqiuzhi.com/jobs/1204385.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8)** | 深圳 | 2026-12-11 | — |
 | **安克创新** | **[安全运营实习生](https://jinliqiuzhi.com/jobs/1198739.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8)** | 深圳 | 2026-12-09 | — |
 | **字节跳动** | **[安全实习生 - 安全与风控](https://jinliqiuzhi.com/jobs/1211301.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8)** | 北京 | 2026-12-03 | — |
-| **交通运输信息安全中心** | **[（信息化、网络安全、计算机）技术测评实习生](https://jinliqiuzhi.com/jobs/1173538.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8)** | 北京 | 2026-11-26 | — |
-| **作业帮** | **[信息安全实习生（D111563 ）](https://jinliqiuzhi.com/jobs/1172698.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8)** | 北京 | 2026-11-26 | — |
 
 ## 系统安全
 
@@ -114,7 +111,6 @@
 |---|---|---|---|---|
 | **Infineon** | **[Collect technical documents, organize data, and assist AC with work](https://jinliqiuzhi.com/jobs/1220237.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E6%8A%80%E6%9C%AF%E6%96%87%E6%A1%A3%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 重庆 | 2026-12-22 | — |
 | **清微智能** | **[AI 芯片方向 · 技术文档与项目支持实习生](https://jinliqiuzhi.com/jobs/1212979.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E6%8A%80%E6%9C%AF%E6%96%87%E6%A1%A3%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-16 | — |
-| **交通运输信息安全中心** | **[（信息化、网络安全、计算机）科研实习生](https://jinliqiuzhi.com/jobs/1173540.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_internship&utm_content=%E6%8A%80%E6%9C%AF%E6%96%87%E6%A1%A3%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-11-26 | — |
 
 ## 系统管理员
 
